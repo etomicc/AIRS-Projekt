@@ -30,3 +30,31 @@ h2{
     border-image: linear-gradient(to right, #8b2c1f, #e0b04a) 1;
 }
 
+main{
+    max-width:1000px;
+    margin:0 auto;
+    padding:20px;
+
+}
+
+section{
+    margin-bottom:40px;
+}
+
+/*poveznice*/
+a{
+    color:#8b2c1f;
+    text-decoration:none;
+    border-bottom:1px dotted #8b2c1f;
+}
+
+a:hover{
+    color:#e0b04a;
+}
+
+/*slike*/
+img{
+    
+    max-width:100%;
+    border-radius:8px;
+}
