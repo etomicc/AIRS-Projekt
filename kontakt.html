@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Osteria Monte</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Osteria Monte</h1>
+        <nav>
+            <ul class = "izbornik">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="jelovnik.html">Jelovnik</a></li>
+                <li><a href="rezervacija.html">Rezervacija</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <h2>Kontakt</h2>
+        <p>Imate pitanja? Kontaktirajte nas!</p>
+        <address>
+            <p>Osteria Monte</p>
+            <p>Adresa: Ulica Ilica 123, 10000 Zagreb</p>
+            <p>Telefon: +385 1 234 5678</p>
+            <p>Email: info@osteriamonte.hr</p>
+        </address>
+
+            <section id="radno-vrijeme">
+                <h2>Radno vrijeme</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dan</th>
+                            <th>Od</th>
+                            <th>Do</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ponedjeljak - Petak</td>
+                            <td>12:00</td>
+                            <td>22:00</td>
+                        </tr>
+                        <tr>
+                            <td>Subota</td>
+                            <td>12:00</td>
+                            <td>23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Nedjelja</td>
+                            <td>12:00</td>
+                            <td>22:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+                <section id="karta">
+                <h2>Gdje se nalazimo</h2>
+                <iframe src="https://www.google.com/maps?q=Zagreb&output=embed"
+                    title="Karta lokacije" loading="lazy" width="100%" height="300">
+                </iframe>
+            </section>
+
+            <section id="recenzije">
+                <h2>Recenzije gostiju</h2>
+            <!--Scrollabilna kartica-->
+                <div id="popis-recenzija" class="scroll-kartica"></div>
+            </section>
+
+            <section id="ostavi-recenziju">
+                <h2>Ostavite recenziju</h2>
+                <form id="forma-recenzija" novalidate>
+                    <input type="hidden" id="id-recenzije" name="id-recenzije" value="">
+                    <label for="ime-gosta">Ime:</label>
+                    <input type="text" id="ime-gosta" name="ime-gosta" required>
+                    <label for="lozinka"> Lozinka(za kasnije brisanje recenzije):</label>
+                    <input type="password" id="lozinka" name="lozinka" required minlength="6">
+                    <label for="posjeti">Koliko ste puta bili kod nas (0 - 100):</label>
+                    <input type="number" id="posjeti" name="posjeti" min="0" max="100" required>
+                    <label for="ocjena">Ocjena (1-5): <span id="ocjena-vrijednost">3</span></label>
+                    <input type="range" id="ocjena" name="ocjena" min="1" max="5" value="3">
+
+                    <fieldset>
+                        <legend>Što ste jeli?</legend>
+                        <input type="radio" id="r-tjestenina" name="jelo" value="tjestenina" checked>
+                        <label for="r-tjestenina">Tjesteninu</label>
+                        <input type="radio" id="r-pizza" name="jelo" value="pizza">
+                        <label for="r-pizza">Pizzu</label>
+                        <input type="radio" id="r-meso" name="jelo" value="meso">
+                        <label for="r-meso">Meso</label>
+                        <input type="radio" id="r-riba" name="jelo" value="riba">
+                        <label for="r-riba">Ribu</label>
+                        <input type="radio" id="r-desert" name="jelo" value="desert">
+                        <label for="r-desert">Desert</label>
+
+                    </fieldset>
+
+                          <label for="boja">Boja kartice recenzije:</label>
+                    <input type="color" id="boja" name="boja" value="#f0f0">
+
+                    <label for="slika">Slika jela:</label>
+                    <input type="file" id="slika" name="slika" accept="image/*">
+
+                    <label for="komentar">Komentar:</label>
+                    <textarea id="komentar" name="komentar" rows="4" required></textarea>
+
+                    <input type="checkbox" id="preporuka" name="preporuka">
+                    <label for="preporuka">Preporučio/la bih restoran</label>
+
+                    <p id="poruka-recenzija" class="poruka"></p>
+                    <button type="submit" id="gumb-posalji">Pošalji recenziju</button>
+                </form>
+            </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy;2026 Osteria Monte. Sva prava pridržana.</p>
+        <p><a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer">Posjetite nas na Tripadvisoru</a></p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+                   
+
+   
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="HR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezervacija | Osteria Monte</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">Osteria Monte</h1>
+        <nav>
+            <ul class = "izbornik">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="jelovnik.html">Jelovnik</a></li>
+                <li><a href="rezervacija.html">Rezervacija</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Rezervacija stola</h2>
+
+        <form id="forma-rezervacija" novalidate>
+            <input type="hidden" id="izvor" name="izvor" value="web-stranica">
+            <label for="ime">Ime i prezime:</label>
+            <input type="text" id="ime" name="ime" required minlength="3">
+            <label for="datum">Datum:</label>
+            <input type="date" id="datum" name="datum" required>
+            <label for="vrijeme">Vrijeme (aktivno nakon odabira datuma):</label>
+            <select id="vrijeme" name="vrijeme" required disabled>
+                <option value="">-- Odaberite datum --</option>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="18:00">18:00</option>
+                <option value="19:00">19:00</option>
+                <option value="20:00">20:00</option>
+            </select>
+
+            <label for="osobe">Broj osoba (1 - 10):</label>
+            <input type="number" id="osobe" name="osobe" min="1" max="10" required>
+            <fieldset>
+                <legend>Gdje želite sjediti?</legend>
+                <input type="radio" id="unutra" name="mjesto" value="unutra" checked>
+                <label for="unutra">Unutra</label>
+                <input type="radio" id="terasa" name="mjesto" value="terasa">
+                <label for="terasa">Terasa</label>
+            </fieldset>
+
+            <input type="checkbox" id="rodendan" name="rodendan">
+            <label for="rodendan">Slavimo rođendan</label>
+
+            <p id="poruka-rezervacija" class="poruka"></p>
+            <button type="submit" id="gumb-rezerviraj">Rezerviraj</button>
+        </form>
+
+        <section id="popis-rezervacija">
+            <h2>Vaše rezervacije</h2>
+            <ul id="rezervacije"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;2026 Osteria Monte. Sva prava pridržana.</p>
+        <p><a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer">Posjetite nas na Tripadvisoru</a></p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelovnik | Osteria Monte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">Osteria Monte</h1>
+        <nav>
+            <ul class = "izbornik">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="jelovnik.html">Jelovnik</a></li>
+                <li><a href="rezervacija.html">Rezervacija</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Jelovnik</h2>
+        <p>
+            <a href="#deserti">Skoči na deserte</a>
+        </p>
+
+        <section id = "alati">
+            <label for="pretraga">Pretraži jelovnik:</label>
+            <input type="text" id="pretraga" name="npr. Carbonara">
+            <label for="kategorija">Kategorija:</label>
+            <select id="kategorija">
+                <option value="sve">Sve</option>
+                <option value="predjela">Predjela</option>
+                <option value="tjestenina">Tjestenine</option>
+                <option value="pizza">Pizze</option>
+                <optgroup label="Glavna jela">
+                    <option value="meso">Meso</option>
+                    <option value="riba">Riba</option>
+                </optgroup>
+                <option value="desert">Deserti</option>
+            </select>
+
+            <label for="sortiranje">Sortiraj po:</label>
+            <select id="sortiranje">
+                <option value="naziv">Nazivu</option>
+                <option value="cijena_rastuce">Cijeni rastuće</option>
+                <option value="cijena_padanje">Cijeni padajuće</option>
+            </select>
+        </section>
+
+        <section id="popis-jela" class="grid"></section>
+        <p id="poruka-jelovnik"></p>
+
+        <section id="kosarica">
+            <h2>Košarica</h2>
+            <ul id="stavke-kosarice"></ul>
+            <p>Ukupno: <span id="ukupno">0.00</span> EUR</p>
+        </section>
+
+        <section id="dnevni-meni">
+            <h2>Dnevni meni</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jelo</th>
+                        <th>Cijena</th>
+                        <th>Alergeni</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pasta Carbonara</td>
+                        <td>8.50 EUR</td>
+                        <td>Gluten, Jaja, Mlijeko</td>
+
+                    </tr>
+                    <tr>
+                        <td>Minestrone</td>
+                        <td>6.50 EUR</td>
+                        <td>Celer</td>
+                    </tr>
+                    <tr>
+                        <td>Rižoto s gljivama</td>
+                        <td>11.50 EUR</td>
+                        <td>Mlijeko</td>
+                    </tr>
+                    <tr>
+                        <td>Braciola</td>
+                        <td>14.00 EUR</td>
+                        <td>Gluten, Mlijeko, Pinjoli, Jaja</td>
+                    </tr>
+                    <tr>
+                        <td>Lasagna Verde</td>
+                        <td>15.00 EUR</td>
+                        <td>Gluten, Jaja</td>
+                    </tr>
+                    <tr>
+                        <td>Rižoto Milanese</td>
+                        <td>12.00 EUR</td>
+                        <td>Mlijecni proizvodi, Celer</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="deserti">
+            <h2>Deserti</h2>
+            <ul>
+                <li>Tiramisu - 8.00 EUR</li>
+                <li>Panna Cotta s voćnim umakom - 5.50 EUR</li>
+                <li>Gelato - 3.50 EUR</li>
+                <li>Cannoli sa sicilijanskom ricottom - 7.00 EUR</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;2026 Osteria Monte. Sva prava pridržana.</p>
+        <p><a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer">Posjetite nas na Tripadvisoru</a></p>
+
+    </footer>
+            <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+            <script src="js/script.js"></script>
+        
+    
+</body>
+</html>
