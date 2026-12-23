@@ -93,4 +93,25 @@ header{
 }
 
 
+/*---HERO POZADINA---*/
+
+.hero{
+    text-align:center;
+    padding: 80px 20px;
+    color:white;
+    background:linear-gradient(135deg, #8b2c1f,#e0b04a,#3b2a20,#8b2c1f);
+}
+
+.hero h2{
+    color:white;
+    border:none;
+    font-size:2.5rem;
+}
+
+#sat{
+    font-weight:bold;
+    font-size:1.3rem;
+}
+
+
 
